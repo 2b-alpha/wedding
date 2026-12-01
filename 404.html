@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 청첩장은 https://sj-20270313.vercel.app 으로 옮겼다. 이 페이지는 옛 주소(2b-alpha.github.io/wedding/)로 들어온 사람을 새 주소로 보내기만 한다.
+     카톡·문자 미리보기는 이동을 따라가지 않으므로 제목·설명을 여기에도 적어 둔다 (청첩장의 index.html <head> 와 같게 유지).
+     404.html 은 이 파일과 같은 내용이다 — /wedding/B/ 같은 하위 주소로 들어와도 같은 자리로 보내려고 둔다. 고치면 둘 다 고친다 -->
+<title>김성준 ♥ 권주영 결혼합니다</title>
+<meta name="description" content="2027년 3월 13일 토요일 오후 1시">
+<meta property="og:type" content="website">
+<meta property="og:title" content="김성준 ♥ 권주영 결혼합니다">
+<meta property="og:description" content="2027년 3월 13일 토요일 오후 1시">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<script>
+  // /wedding 뒤의 경로(/B/ 등)와 ?·# 를 그대로 붙여 새 주소로 보낸다. 뒤로 가기에 이 페이지가 남지 않게 replace 를 쓴다
+  var path = location.pathname.replace(/^\/wedding(?=\/|$)/, "") || "/";
+  location.replace("https://sj-20270313.vercel.app" + path + location.search + location.hash);
+</script>
+<!-- 스크립트가 꺼진 브라우저용 -->
+<noscript><meta http-equiv="refresh" content="0; url=https://sj-20270313.vercel.app/"></noscript>
+</head>
+<body>
+<p style="padding:40px 24px;text-align:center"><a href="https://sj-20270313.vercel.app/">청첩장으로 이동합니다</a></p>
+</body>
+</html>
